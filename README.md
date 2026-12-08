@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Jyothi Madhurya Nalam – AI Solutions Architect · AI Engineer · LLMs · AWS" width="100%">
+  <img src="assets/banner-light.svg" alt="Jyothi Madhurya Nalam – Software Developer · AI Engineer · LLMs · AWS" width="100%">
 </picture>
 
 <p align="center">
@@ -13,10 +13,10 @@
 ## 🧑‍💻 About me
 
 - 🎓 **MSc in Computer Science**, Blekinge Institute of Technology (BTH), Sweden · **B.Tech in Computer Science**, JNTU College of Engineering Kakinada, India
-- 🎯 Looking for **AI Solutions Architect, AI Engineer, ML Engineer and Data Scientist** roles. Available immediately.
-- 🔭 I build and evaluate applications with **large language models and machine learning**, mostly in Python, and like turning research results into tools people can use.
+- 🎯 Looking for **Software Developer, AI Engineer, ML Engineer, AI Solutions Architect and Data Scientist** roles. Available immediately.
+- 🔭 I build software that turns data into results people can trust: backend services and APIs, **large language models and machine learning**, mostly in Python and now also in **Go**.
 - ☁️ Completed **AWS Solutions Architect – Associate** training and enjoy designing how AI systems run in the cloud.
-- 💬 Ask me about LLM evaluation, machine learning, Python or AWS.
+- 💬 Ask me about LLM evaluation, machine learning, Python, Go or AWS.
 - 📍 Based in Sweden.
 
 ## 🚀 Highlights
@@ -50,6 +50,7 @@
 <img src="https://img.shields.io/badge/Time--series_forecasting-334155?style=flat-square" alt="Time-series forecasting">
 
 **Backend & languages**<br>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
 <img src="https://img.shields.io/badge/REST_APIs-1E5AA8?style=flat-square" alt="REST APIs">
@@ -66,6 +67,7 @@
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/CI%2FCD-2EA043?style=flat-square" alt="CI/CD">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
 ## 💼 Work experience
 
@@ -95,6 +97,15 @@
       <p>A CVE-grounded framework that tests whether LLMs can locate and explain the root cause of real software vulnerabilities, and how much context they need.</p>
       <p><sub>346 vulnerability-fix pairs · 2,076 evaluations · 3 prompting strategies. Co-authored with Venkata Vishnu Vardhan Reddy Gurram.</sub></p>
       <p><code>Python</code> <code>Gemini 2.5 Pro</code> <code>Qwen3</code> <code>CVE/CWE</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/JyothiMadhurya/cell-health-monitor">Cell Health Monitor</a></h3>
+      <sub>📡 Go · Network automation</sub>
+      <p>A Go service that watches twelve simulated mobile network cells, detects cells performing worse than their own normal, explains the likely cause with evidence, and applies a fix only after a person approves it. Then it checks that the KPIs really recovered.</p>
+      <p><sub>Goroutines and channels · REST API · live web dashboard · table-driven tests · Docker · GitHub Actions</sub></p>
+      <p><code>Go</code> <code>net/http</code> <code>Docker</code> <code>GitHub Actions</code></p>
     </td>
   </tr>
   <tr>
